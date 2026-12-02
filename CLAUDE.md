@@ -117,7 +117,8 @@ docs/                   upstream's documentation (en, pt_BR), export-ignored
   Reason: a merge into an existing course must never hand the engine an enrolment a teacher suspended by hand.
 - **The bulk operations skip enrolments of other methods.** Reason: a selected user may be enrolled by several
   methods and this one owns only its own.
-- **`lang/pt_br`** exists, in lockstep with `lang/en`, `export-ignore`d; in Portuguese "inscrição", never "matrícula".
+- **`lang/pt_br`** exists, in lockstep with `lang/en`, and ships (never `export-ignore`d); in Portuguese
+  "inscrição", never "matrícula".
 - **Backup carries the open state rows** when users are included, and the files of `enrolcond_userfile`; restore maps
   users back. Reason: without the rows a restored site could never reactivate what the source site suspended.
 - **The method implements `\local_enrolconditions\tree_writer`**, the one writer of the tree that does not validate.
