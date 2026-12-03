@@ -112,6 +112,23 @@ Created by Kelson Medeiros ([moodle-by-kelsoncm](https://github.com/moodle-by-ke
 
 Issues of the upstream project: <https://github.com/moodle-by-kelsoncm/moodle-enrol_conditional/issues>
 
+### Project history and compatibility fork
+
+| Contributor | Contribution |
+| --- | --- |
+| [Kelson Medeiros](https://github.com/moodle-by-kelsoncm/moodle-enrol_conditional) | Original plugin development |
+| [Anderson Blaine](https://github.com/uaiblaine/moodle-enrol_conditional) | Corrections and enhancements |
+| [Josué Marques](https://github.com/josuemarquess/moodle-enrol_conditional) | Moodle 5.1.3+ compatibility adaptations |
+
+This repository is directly based on Anderson Blaine's enhanced fork of the original plugin developed by Kelson Medeiros.
+
+The purpose of this fork is to preserve the original functionality and previous enhancements, focusing exclusively on compatibility adaptations for Moodle 5.1.3+.
+
+**Compatibility status:** Under validation.
+
+All existing copyright notices, authorship credits and licensing terms are preserved.
+
+
 
 Translations
 ------------
