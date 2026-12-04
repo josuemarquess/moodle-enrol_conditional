@@ -47,4 +47,4 @@ jobs:
       runner: ${{ (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository) && vars.CI_RUNNER || '' }}
       moodle-core-branch: MOODLE_501_STABLE
       # The condition engine this enrolment method requires, installed beside it.
-      plugin-dependencies: uaiblaine/moodle-local_enrolconditions,main
+      plugin-dependencies: josuemarquess/moodle-local_enrolconditions,moodle-5.1
