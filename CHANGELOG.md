@@ -10,6 +10,29 @@ All notable changes to the Conditional self enrolment plugin will be documented 
   repository: many sites install straight from GitHub. The package for the Moodle plugins
   directory stays English-only and is built apart.
 
+
+## 1.1.2+uai.2-moodle51-rc2 - 2026-12-03
+
+### Compatibility
+
+- Target Moodle 5.1.3+ compatibility.
+- Adjust minimum Moodle version requirements.
+- Adapt password generation and validation API calls for Moodle 5.1.
+- Align the local_enrolconditions plugin dependency.
+- Target Moodle 5.1 in automated testing configuration.
+
+### Project attribution
+
+- Original development: Kelson Medeiros.
+- Corrections and enhancements: Anderson Blaine.
+- Moodle 5.1.3+ compatibility adaptations: Josué Marques.
+
+This adaptation aims to preserve all existing features and previous enhancements without introducing new functionality.
+
+**Status:** Pre-release, pending functional validation.
+
+
+
 ## 1.1.2+uai.2 - 2026-12-01
 
 ### Fixed
