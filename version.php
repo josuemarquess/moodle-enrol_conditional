@@ -24,12 +24,14 @@
 
 defined('MOODLE_INTERNAL') || die();
 
+
 $plugin->component = 'enrol_conditional';
-$plugin->version = 2026120100;
-$plugin->requires = 2026100500;
-$plugin->supported = [503, 503];
-$plugin->release = '1.1.2+uai.2';
-$plugin->maturity = MATURITY_STABLE;
+$plugin->version = 2026120301;
+$plugin->requires = 2025100603;
+$plugin->supported = [501, 501];
+$plugin->release = '1.1.2+uai.2-moodle51-rc2';
+$plugin->maturity = MATURITY_RC;
 $plugin->dependencies = [
-    'local_enrolconditions' => 2026112301,
+    'local_enrolconditions' => 2026120301,
 ];
+
