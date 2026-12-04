@@ -31,8 +31,8 @@ permissions:
 
 jobs:
   # One reusable-workflow call per supported Moodle branch (version.php
-  # $plugin->supported = [503, 503]) - update these jobs when the supported range
-  # changes, in the same commit as the version.php change. 5.3 is the highest and
+  # $plugin->supported = [501, 501]) - update these jobs when the supported range
+  # changes, in the same commit as the version.php change. 5.1 is the highest and
   # only branch, so it runs the full PHP x DB matrix. PHPUnit and Behat run on
   # every runtime leg.
   #
@@ -40,11 +40,11 @@ jobs:
   # sends them to the LAN CI hosts' self-hosted runners when the repository variable
   # CI_RUNNER is set (`mdl runner add <repo>`); a pull request from a fork always stays on
   # GitHub's ubuntu-24.04, and the hosts refuse code from forks anyway.
-  ci-503:
-    name: Moodle 5.03
+  ci-501:
+    name: Moodle 5.01
     uses: uaiblaine/moodle-workflows/.github/workflows/moodle-plugin-ci.yml@main
     with:
       runner: ${{ (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository) && vars.CI_RUNNER || '' }}
-      moodle-core-branch: MOODLE_503_STABLE
+      moodle-core-branch: MOODLE_501_STABLE
       # The condition engine this enrolment method requires, installed beside it.
       plugin-dependencies: uaiblaine/moodle-local_enrolconditions,main
