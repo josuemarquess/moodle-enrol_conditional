@@ -21,8 +21,11 @@ This repository is a fork of [moodle-by-kelsoncm/moodle-enrol_conditional](https
 Requirements
 ------------
 
-- Moodle 5.3 LTS or later (`$plugin->requires` 2026100200; tested on Moodle 5.3).
-- [`local_enrolconditions`](https://github.com/uaiblaine/moodle-local_enrolconditions) 1.2.0+uai.2 (2026112301) or later, which provides the condition engine and the `enrolcond` subplugins. Moodle does not allow subplugins in enrolment plugins, which is why the engine is a separate plugin. Its documentation: <https://moodle-by-kelsoncm.github.io/moodle-local_enrolconditions/>.
+- Moodle 5.1.3 or later within the Moodle 5.1 series (`$plugin->requires` 2025100603).
+- [`local_enrolconditions`](https://github.com/josuemarquess/moodle-local_enrolconditions/tree/moodle-5.1) 1.2.0+uai.4-moodle51-rc2 (2026120301) or later, which provides the condition engine and the `enrolcond` subplugins. Moodle does not allow subplugins in enrolment plugins, which is why the engine is a separate plugin. Its original documentation: <https://moodle-by-kelsoncm.github.io/moodle-local_enrolconditions/>.
+- This compatibility adaptation is a pre-release and is pending functional validation.
+
+
 
 
 Installation
