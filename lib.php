@@ -658,7 +658,7 @@ class enrol_conditional_plugin extends enrol_plugin implements
         $fields = $this->get_instance_defaults();
 
         if ($this->get_config('requirepassword')) {
-            $fields['password'] = \core\di::get(\core\authentication\password::class)->generate(20);
+            $fields['password'] = generate_password(20);
         }
 
         return $this->add_instance($course, $fields);
@@ -1108,7 +1108,7 @@ class enrol_conditional_plugin extends enrol_plugin implements
             }
             // Only check the password if it is set.
             if (enrolment_key::is_required($instance) && $this->get_config('usepasswordpolicy')) {
-                if (!\core\di::get(\core\authentication\password::class)->check_policy($instance->password, $errmsg)) {
+                if (!check_password_policy($instance->password, $errmsg)) {
                     return false;
                 }
             }
@@ -1404,7 +1404,7 @@ class enrol_conditional_plugin extends enrol_plugin implements
             } else if (enrolment_key::is_key((string) $data['password'])) {
                 if ($policy) {
                     $errmsg = '';
-                    if (!\core\di::get(\core\authentication\password::class)->check_policy($data['password'], $errmsg)) {
+                    if (!check_password_policy($data['password'], $errmsg)) {
                         $errors['password'] = $errmsg;
                     }
                 }
@@ -1891,7 +1891,7 @@ class enrol_conditional_plugin extends enrol_plugin implements
                 $errors['errorpasswordtoolong'] = new lang_string('err_maxlength', 'form', 50);
             }
             if ($policy) {
-                $errarray = \core\di::get(\core\authentication\password::class)->get_policy_errors($enrolmentdata['password']);
+                $errarray = get_password_policy_errors($enrolmentdata['password']);
                 foreach ($errarray as $i => $err) {
                     $errors['enrol_conditional' . $i] = $err;
                 }
