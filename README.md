@@ -21,8 +21,10 @@ This repository is a fork of [moodle-by-kelsoncm/moodle-enrol_conditional](https
 Requirements
 ------------
 
-- Moodle 5.3 LTS or later (`$plugin->requires` 2026100200; tested on Moodle 5.3).
-- [`local_enrolconditions`](https://github.com/uaiblaine/moodle-local_enrolconditions) 1.2.0+uai.2 (2026112301) or later, which provides the condition engine and the `enrolcond` subplugins. Moodle does not allow subplugins in enrolment plugins, which is why the engine is a separate plugin. Its documentation: <https://moodle-by-kelsoncm.github.io/moodle-local_enrolconditions/>.
+- Moodle 5.1.3 or later (`$plugin->requires` 2025100603).
+- Compatibility adaptations targeting the Moodle 5.1 branch.
+- `local_enrolconditions` version 2026120301 or later.
+- This RC2 release is intended for testing and validation in a staging environment before production deployment.
 
 
 Installation
@@ -33,6 +35,31 @@ Install `local_enrolconditions` to folder `/local/enrolconditions` and this plug
 See http://docs.moodle.org/en/Installing_plugins for details on installing Moodle plugins.
 
 After installation, enable the method in *Site administration > Plugins > Enrolments > Manage enrol plugins*, then add the "Conditional self enrolment" method to a course. The method is disabled by default in new courses (`enrol_conditional/status`).
+
+Both plugins must be installed in the following order:
+
+### Step 1 - Condition engine
+
+- Plugin: local_enrolconditions
+- Directory: /local/enrolconditions
+- [Download RC2](https://github.com/josuemarquess/moodle-local_enrolconditions/releases/tag/moodle51-rc2)
+
+### Step 2 - Conditional enrolment
+
+- Plugin: enrol_conditional
+- Directory: /enrol/conditional
+- [Download RC2](https://github.com/josuemarquess/moodle-enrol_conditional/releases/tag/moodle51-rc2)
+
+### Step 3 - Moodle upgrade
+
+Navigate to Site administration > Notifications
+and complete the plugin installation process.
+
+### Step 4 - Validation
+
+Enable Conditional self enrolment and validate
+its functionality in a staging environment
+before production deployment.
 
 
 Usage
